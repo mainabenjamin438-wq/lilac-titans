@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial scale=1.0">
+        <title>maina website design</title>
+        <link rel="stylesheet" href="lilac.css">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+    <body>
+        <section class="time">
+            <h4 id="clock"></h4>
+
+        </section>
+        <section class="home" id="home">
+            <div class="logo2"><img src="logo.jpg"></div>
+            
+            <div class="logo">ST. PETERS HIGH SCHOOL MUSIKOMA<br>FORM FOUR PURPLE 2025 ALUMNI<br>(THE LILAC TITANS "PSALMS 133:1")</div>
+            <nav>
+                <div class="nav-links" id="navlinks">
+                    <i class="fa fa-times" id="close" onclick="hideMenu()"></i>
+                    <ul>
+                        <li><a href="#home">HOME</a></li>
+                        <li><a href="#about">ABOUT</a></li>
+                        <li><a href="#memories">MEMORIES</a></li>
+                        <li><a href="gallery.html">GALLERY</a></li>
+                        <li><a href="#future">FUTURE</a></li>
+                        <li><a href="#contact">CONTACT</a></li>
+                        <li><a href="#feedback">FEEDBACK</a></li>
+                    </ul>
+                    
+                </div>
+               <i class="fa fa-bars" id="bar" onclick="showMenu()"></i>
+            </nav>
+            <div class="text-box">
+                <h1>The Lilac Titas 4 Purple</h1>
+                <p>A class united by Friendship,<br>
+                Memories, Hordwork and Dreams for the feature.</p>
+                <a href="#about" class="hero-btn">Explore More</a>
+            </div>
+
+        </section>
+   
+<!-------about------>
+        <section class="About" id="about">
+            <h1>About Our Class</h1>
+            <div class="about-class">
+                <p>The Lilac Titans four Purple was more than just a classroom. it was a family built through learning,<br>
+                 teamwork, thoughts and unfogetteble memories.<br>
+                 through out our high school journey, We supported one another academically and socially,<br> 
+                 creating bonds that will remain strong even after graduation
+                </p>
+                <br>
+                <p>As the Form 4 class of 2025,<br>We faced challanges together,<br>
+                Celebrated achievements together<br> And creat moments that will remain part of our story</p>
+                <br><p>This web was created to preserve our memories and <br> keep our band alive even after school</p>
+            </div>
+
+        </section>
+
+<!-------memories---->
+<section class="memories" id="memories">
+    <h1>Class Memories</h1>
+    <div class="cls-mmry">
+        <p>From class moments, jokes<br>
+        School trips,<br>
+        geme,<br>
+        group discussions,<br>
+        events and loughter during breaks,<br>
+        Our class created unforgettable memories that will<br>
+        stay in our hearts forever.</p>
+    </div>
+</section>
+<!------------gallery---->
+<section class="future" id="future">
+    <div class="future-class">
+        <h1>Future Goals</h1>
+        <h2>Our Future</h2>
+        <p>Although school ended, Our dreams continue.<br>
+            The <span>Lila Titans 4 purple</span> believes in success,<br>
+            growth and supporting one another in the future. We hope to become<br>
+            leaders, professionals, innovaators and responsible members of society</p>
+    </div>
+</section>
+<!----contacts-->
+<section class="contact" id="contact">
+    <h1>Stay Connected</h1>
+    <p>Follow our class social and stay connected</p>
+    <div class="social">
+        <a href="https://chat.whatsapp.com/L29VQxy3xehFum5TvSZvY0">CONNECT WITH LILAC TITANS ON WHATSAPP</a>
+        <br><br><a href="https://wa.me/254757023547">ADMIN</a>
+    </div>
+</section>
+<!------feedback---->
+<section class="feedback" id="feedback">
+    <h1>Feedback</h1>
+    <p>we would like you to give your feedback, what you can say about this web<br></p>
+	<form action="https://formspree.io/f/xdajaazg" method="post">
+ 		<input name="name" id="name" placeholder="Enter your Name" type="text" required>
+ 		<input name="Email" id="email" placeholder="Email required" type="email" required>
+		<textarea name="message" id="name" placeholder = "write your feedback..." required></textarea>
+        <input type="hidden" name="_next" value="htts://mainabenjamin-web.netlify.app">
+  		<button class = "submit">Submit</button>
+	</form>
+    <script>
+        const form = document.querySelector("form");
+        form.addEventListener("submit", function (){
+            setTimeout(function(){
+                form.reset();
+
+            },1000)
+
+        });
+
+    </script>
+   
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-----Javascript for Toggle Menu---->
+        <script>
+
+            var navlinks = document.getElementById("navlinks");
+            function showMenu(){
+                navlinks.style.right = "0";
+            }
+            function hideMenu(){
+                navlinks.style.right = "-200px"
+            }
+    
+            
+        </script>
+        <script>
+            function showtime(){
+                let now = new Date();
+                let time = now.toLocaleTimeString();
+                document.getElementById("clock").innerHTML = time;
+
+            }
+            showtime();
+            setInterval(showtime, 1000);
+        </script>
+
+<footer>
+    </p> <p>The Lilac Titans 4 Purple © 2025 by maina Benjamin</p>
+</footer>
+    </body>
+</html>

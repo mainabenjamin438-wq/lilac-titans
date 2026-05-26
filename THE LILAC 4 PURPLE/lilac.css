@@ -1,0 +1,445 @@
+*{
+    margin: 2px;
+    padding: 0;
+    overflow-x: hidden;
+}
+body{
+    margin: 0;
+    padding: 0;
+    right: 0;
+    overflow-x: hidden;
+}
+#clock{
+    font-size: 20pxpx;
+    color: blue;
+    text-align: center;
+    margin-top: 2px;
+    font-weight: bold;
+}
+.home button{
+    color: blue;
+    position: absolute;
+}
+.logo2 img{
+    width: 20%;
+    position: absolute;
+    display: flex;
+    left: 2px;
+    border-radius: 15px;
+    background: purple;
+    background-size: cover;
+}
+.logo{
+    width: 20%;
+    left: 10px;
+    top: 20px;
+    padding: 5px;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 2px;
+    color: black;
+    position: absolute;
+    text-shadow: black;
+    animation: move 10s ease infinite;
+}
+@media(max-width:768px){
+    .logo{
+        width: 70%;
+        font-size: 14px;
+    }
+}
+
+.home{
+    width: 100%;
+    background-size: cover;
+    margin: 0;
+    padding: 0px;
+    margin-top: 20px;
+    min-height: 150vh;
+    right: 0;
+    background: url(lilac.jpg.png);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.hero-btn{
+    color: blue;
+    padding: 4px;
+}
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: center;
+    top:0;
+}
+
+.nav-links{
+    flex: 1;
+    text-align: right;
+    border: none;
+    width: 50%;
+    position: fixed;
+    right: 60px;
+    z-index: 100;
+     
+
+}
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+}
+.nav-links li a{
+    text-decoration: none;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 13px;
+    background: #cc38ed;
+    transition: 0.4s ease-in-out;
+    padding: 5px;
+    z-index: 10;
+}
+.nav-links li a:hover{
+    background: #fff;
+    padding: 5px;
+    border: 1px solid white;
+}
+nav .fa{
+    display: none;
+    
+}
+#darkMode{
+    display: none;
+}
+#LightMode{
+    display: none;
+}
+@media(max-width: 768px){
+    #darkMode{
+        display: block;
+    }
+    #LightMode{
+        display: block;
+    }
+    .nav-links ul li a:hover{
+        background: white;
+        padding: 5px;
+        border: 1px solid white;
+        color: purple;
+        transition: 0.5s;
+    }
+    .nav-links ul li{
+        display: block;
+    }
+    .nav-links{
+        position: fixed;
+        background: #cc38ed;
+        height: 100vh;
+        width: 160px;
+        top: 1;
+        padding: 3px;
+        right: -300px;
+        text-align: left;
+        z-index: 100;
+        transition: 1s;
+        margin-right: 2px;
+        animation-duration: 2s;
+    }
+    #bar{
+        right: 60px;
+        color: black;
+        z-index: 2;
+        position: fixed;
+        justify-items: right;
+        display: block;
+        top: 3;
+        margin: 5px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+    #close{
+        position: absolute;
+        justify-items: right;
+        display: block;
+        color: #fff;
+        top: 3;
+        right: 30px;
+        margin: 5px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+    .nav-links ul{
+        padding: 5px;
+    }
+    .nav-links li a{
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.4s ease-in-out;
+    }
+    .About h1{
+    font-size: 10px; 
+    padding-top: 20px;   
+    }
+}
+.text-box{
+    text-align: center;
+    top: 80%;
+    left: 50%;
+    color: #fff;
+    position: absolute;
+    width: 90%;
+    transform: translate(-50%,-50%);
+}
+/*----about our class---*/
+.About{
+    height: 150vh;
+    background: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(happy.jpg);
+    width: 100%;
+    background-size: cover;
+    margin: auto;
+    margin-top: 30px;
+
+}
+.About h1{
+    font-size: 62px;
+    color: #cc38ed;
+    text-align: center;
+}
+.about-class{
+    border-radius: 2px;
+    margin-bottom: 5px;
+    padding: 15px;
+    color: #fff;
+    font-style: italic;
+    box-sizing: border-box;
+    transition: 0.5s;
+    margin-top: 5px;
+    display: block;
+}
+.about-class:hover{
+    border: 2px solid greenyellow;
+    box-shadow: greenyellow;
+    transition: 0.5s;
+}
+/*-----memories---*/
+.memories{
+    height: 150vh;
+    background: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(david.jpg.jpg);
+    width: 100%;
+    background-size: cover;
+    margin: auto;
+    margin-top: 30px;
+}
+@media(max-width: 768px){
+    .memories h1{
+    color: #cc38ed;
+    text-align: center;
+    font-size: 40pxpx;
+    text-align: center;
+    }
+}
+.memories h1{
+    color: #cc38ed;
+    text-align: center;
+    font-size: 58px;
+    text-align: center;
+}
+.cls-mmry{
+    display: block;
+    width: 95%;
+    flex-direction: column;
+    padding: 10px;
+    justify-content: center;
+    left: 2px;
+    position: relative;
+    font-weight: 500;
+    font-style: italic;
+    color: #cc38ed;
+}
+.cls-mmry p{
+    font-size: 22px;
+}
+.future{
+    height: 100vh;
+    background: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(logo.jpg);
+    width: 100%;
+    background-size: cover;
+    margin: auto;
+    margin-top: 30px;
+}
+.future-class h1{
+    text-align: center;
+    color: #cc38ed;
+    font-size: 50px;
+}
+.future-class h2{
+    text-align: center;
+    color: #cc38ed;
+}
+span{
+    color: blue;
+}
+@media(max-width: 768px){
+    .future-class p{
+        font-style: oblique;
+        font-size: 18px;
+        text-align: left;
+        width: 80%;
+        left: 2px;
+        position: absolute;
+
+    }
+    .future-class h1{
+    text-align: center;
+    color: #000;
+    font-size: 28px;
+    }
+    .future-class{
+        min-height: 100vh;
+        width: 100%;
+        padding: 2px;
+        text-align: left;
+        align-items: left;
+    }
+}
+.future-class p{
+    font-style: oblique;
+    height: auto;
+    text-align: center;
+    padding: 10px;
+    font-size: 23px;
+    margin: 15px;
+    width: 80%;
+    color: #fff;
+
+}
+.text-box h1{
+    color: #cc38ed;
+}
+.feedback{
+    width: 100%;
+    min-height: 45vh;
+    background: #f4f4f4;
+    background-size: cover;
+    margin: auto;
+    margin-top: 30px;
+
+    
+}
+.feedback p{
+    padding: 3px;
+    top: 5px;
+    color: rgb(43, 25, 245);
+    left: 60px;
+    position: relative;
+}
+.feedback h1{
+    left: 60px;
+    position:relative;
+    margin-top: 10px;
+    
+}
+form{
+    width: 90%;
+    min-height: 40vh;
+    max-height: 45vh;
+    margin: auto;
+    display: block;
+    left: 10px;
+}
+form input{
+    display: block;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 5px;
+    padding: 5px;
+    justify-content: center;
+    color: green;
+    border: 2px solid #cc38ed;
+    border-radius: 1px;
+}
+form textarea{
+    width: 70%;
+    padding: 10px;
+    margin: 5px;
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 11px;
+    border: 2px solid #cc38ed;
+    border-radius: 4px;
+    box-sizing: border-box;
+
+}
+form button{
+    margin: auto;
+    padding: 5px;
+    color: #fff;
+    background: blue;
+    justify-content: left;
+    text-align: left;
+    display: flex;
+    left: 100px;
+    position: absolute;
+}
+@media(max-width: 768px){
+	.feedback{
+        width: 100%;
+        min-height: 60vh;
+        background: #f4f4f4;
+	}
+    .feedback p{
+        align-items: center;
+        left: 5px;
+    }
+    form button{
+    margin: auto;
+    padding: 5px;
+    color: #fff;
+    background: blue;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    }
+
+}
+.contact{
+    background: #1a1a1a;
+    text-align: center;
+    width: 100%;
+    background-size: cover;
+    margin: auto;
+    margin-top: 30px;
+
+}
+.contact h1{
+    color: #cc38ed;
+
+}
+.contact p{
+    color: #fff;
+}
+.social{
+    margin-top: 30px;
+    padding: 10px;
+}
+.social a{
+    margin: 15px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.social a:hover{
+    transform: scale(1.2);
+}
+/*----footer---*/
+footer{
+    background: #000;
+    text-align: center;
+    color: #fff;
+    width: 100%;
+    background-size: cover;
+    margin: auto;
+    margin-top: 30px;
+}
